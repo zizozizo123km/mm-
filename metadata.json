@@ -1,0 +1,6 @@
+{
+  "name": "BAC DZ AI",
+  "description": "تطبيق BAC DZ AI للوصول إلى منصة التعليم وتقديم الدعم للطلبة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
